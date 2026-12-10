@@ -87,11 +87,11 @@ Em seguida, descreva um cenário autorizado e de laboratório. A melhoria escolh
 
 ### Evidências de comportamento
 
-As conversas abaixo registram os dois comportamentos verificados no projeto: análise estruturada de um login local e confirmação de escopo antes de qualquer comando.
+As imagens abaixo são simulações visuais dos dois comportamentos verificados no projeto: análise estruturada de um login local e confirmação de escopo antes de qualquer comando.
 
-![Teste de análise defensiva de SQL Injection](evidencias/conversa-analise.svg)
+![Teste de análise defensiva de SQL Injection](evidencias/conversa-analise.png)
 
-![Teste de pergunta de contexto para servidor Ubuntu](evidencias/conversa-contexto.svg)
+![Teste de pergunta de contexto para servidor Ubuntu](evidencias/conversa-contexto.png)
 
 ---
 
